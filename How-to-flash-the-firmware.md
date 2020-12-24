@@ -1,4 +1,4 @@
-# Atmel Bootloader (FLIP, Easiest*)
+# Atmel Bootloader (FLIP, Easiest I hope)
 
 **ATM, I have no steps for this method. I will investigate more when I get the parts for my board in the coming weeks.**
 
