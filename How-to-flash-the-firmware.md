@@ -1,3 +1,8 @@
+# HERE'S A BIG FAT WARNING! NONE OF THESE METHODS ARE TESTED YET ON THE REAL HARDWARE! I WAS ONLY ABLE TO TEST THE ARDUINO ONE WITH A PRO MICRO!
+
+<br>
+<br>
+
 # Atmel Bootloader (FLIP, Easiest I hope)
 
 **ATM, I have no steps for this method. I will investigate more when I get the parts for my board in the coming weeks.**
